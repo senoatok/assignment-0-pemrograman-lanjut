@@ -8,7 +8,7 @@ int main() {
     cout << "Silahkan inputkan nama Anda: ";
     getline(cin, nama);
 
-    cout << "Hello " << nama << "!" << endl;
+    cout << "Hello " << nama  << endl;
 
     return 0;
 }
